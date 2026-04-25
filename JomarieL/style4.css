@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+}
+
+/* Back button */
+.back {
+    display: inline-block;
+    margin: 20px;
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* Box */
+.intro-box {
+    width: 60%;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Title */
+.intro-box h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+.intro-text {
+    margin-bottom: 25px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Strength items */
+.skill-item {
+    margin: 20px 0;
+    text-align: left;
+}
+
+.skill-item span {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Progress bar background */
+.progress {
+    width: 100%;
+    height: 10px;
+    background: #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+/* Animated fill */
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #2c3e50;
+    border-radius: 5px;
+    animation: fillBar 1.5s ease forwards;
+}
+
+@keyframes fillBar {
+    from {
+        width: 0%;
+    }
+    to {
+        width: var(--w);
+    }
+}
